@@ -1,0 +1,9 @@
+{
+  "id": "express-expo-postgres",
+  "name": "Absensi",
+  "description": "Aplikasi absensi karyawan digital dengan bukti selfie dan validasi radius GPS.",
+  "baseVersion": "0.1.0",
+  "framework": "express+expo",
+  "database": "postgresql",
+  "scheme": "expressexpo"
+}
